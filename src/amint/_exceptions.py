@@ -1,0 +1,2 @@
+class AmintError(Exception):
+    pass
